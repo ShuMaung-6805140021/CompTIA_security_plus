@@ -1,0 +1,1 @@
+Active reconnaissance is the process of directly interacting with a target system or network to collect information. It can provide more detailed information than passive reconnaissance, but it has a higher chance of being detected by the target's security systems.
