@@ -1,0 +1,41 @@
+- EAP-TTLS (Extensible Authentication Protocol - Tunneled Transport Layer Security) is an EAP authentication method that requires a digital certificate on the authentication server but does not require a digital certificate on the client.
+
+- It creates a secure TLS tunnel between the client and the authentication server. The client then sends its authentication credentials through this encrypted tunnel.
+
+1. How Does EAP-TTLS Work?
+Imagine you want to connect to your university Wi-Fi.
+    1. Your laptop requests network access.
+    2. The authentication server presents its digital certificate.
+    3. Your laptop verifies the server's certificate.
+    4. Both sides establish a secure TLS tunnel.
+    5. Your laptop sends its username and password through the encrypted tunnel.
+    6. The authentication server verifies your credentials.
+    7. If authentication succeeds, you receive network access.
+
+2. EAP-TTLS Authentication Process
+Client (Supplicant)             Authentication Server
+       |                                |
+       |------ Authentication Request ->|
+       |                                |
+       |<----- Server Certificate ------|
+       |                                |
+       | Verify Server Certificate      |
+       |                                |
+       |<==== Secure TLS Tunnel =======>|
+       |                                |
+       |------ Username / Password ---->|
+       |       (Inside TLS Tunnel)      |
+       |                                |
+       |                         Verify Credentials
+       |                                |
+       |<------ Authentication Result -|
+       |                                |
+       |       Network Access           |
+
+Exam Tips
+Remember these key points:
+- EAP-TTLS = Tunneled Transport Layer Security.
+- Client Certificate = Not required.
+- Server Certificate = Required.
+- TLS Tunnel = Protects client authentication credentials.
+- Inner Authentication = Often uses username and password.
