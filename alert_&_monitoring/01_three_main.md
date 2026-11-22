@@ -1,0 +1,4 @@
+- Three main Monitoring Categories
+- systems
+- applications
+- infrastructure
