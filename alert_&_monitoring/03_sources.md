@@ -1,4 +1,4 @@
-# Log Aggregation Sources (CompTIA Security+)
+# Log Aggregation Sources
 
 ## 1. Common Log Aggregation Sources
 
