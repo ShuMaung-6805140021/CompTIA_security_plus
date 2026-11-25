@@ -1,4 +1,4 @@
-# Elastic Security – Cybersecurity (SIEM)
+# Elastic Security – (SIEM)
 
 **Elastic Security** is a security platform developed by Elastic. It helps organizations detect, investigate, and respond to cyber threats by collecting and analyzing security data from endpoints, networks, cloud services, and servers.
 

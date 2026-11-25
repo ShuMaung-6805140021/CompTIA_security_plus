@@ -1,4 +1,4 @@
-# **Port Mirroring – Networking and Cybersecurity (Security+)**
+# \*\*Port Mirroring – Networking and Cybersecurity
 
 **Port Mirroring** is a network switch feature that copies network traffic from one or more switch ports (or VLANs) and sends the copied traffic to another designated port for monitoring and analysis.
 

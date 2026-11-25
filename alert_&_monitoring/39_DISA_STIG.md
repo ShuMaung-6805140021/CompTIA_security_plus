@@ -1,4 +1,4 @@
-# DISA STIG – CompTIA Security+ (SY0-701)
+# DISA STIG
 
 ## 1. What is DISA STIG?
 

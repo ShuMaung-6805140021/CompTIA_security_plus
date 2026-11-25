@@ -1,4 +1,4 @@
-# **Reporting – Cybersecurity (Security+)**
+# \*\*Reporting –
 
 **Reporting** in cybersecurity is the process of collecting, organizing, analyzing, and presenting security information in a clear format so that administrators, security analysts, and management can understand an organization's security status.
 

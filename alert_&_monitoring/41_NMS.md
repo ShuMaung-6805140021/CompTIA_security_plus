@@ -1,4 +1,4 @@
-# Network Management System (NMS) – CompTIA Security+ (SY0-701)
+# Network Management System (NMS)
 
 ## 1. What is a Network Management System (NMS)?
 

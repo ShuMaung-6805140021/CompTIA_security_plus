@@ -1,4 +1,4 @@
-# Syslog – Cybersecurity (Log Management and Monitoring)
+# Syslog – (Log Management and Monitoring)
 
 **Syslog (System Logging Protocol)** is a protocol used to transmit log messages from network devices, servers, operating systems, and applications to a centralized logging server.
 

@@ -1,4 +1,4 @@
-# SIEM (Security Information and Event Management) – CompTIA Security+
+# SIEM (Security Information and Event Management)
 
 **SIEM (Security Information and Event Management)** is a cybersecurity solution that collects, aggregates, monitors, and analyzes security logs and event data from multiple sources to detect suspicious activities, identify potential threats, and generate security alerts.
 

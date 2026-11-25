@@ -1,4 +1,4 @@
-# **Prioritize Alerts – CompTIA Security+**
+# \*\*Prioritize Alerts
 
 **Prioritization** is the process of ranking security alerts based on their severity, potential impact, and urgency so that security analysts can investigate the most important threats first.
 

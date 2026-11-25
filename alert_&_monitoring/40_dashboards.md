@@ -1,4 +1,4 @@
-# Dashboard – CompTIA Security+ (SY0-701)
+# Dashboard
 
 ## 1. What is a Dashboard?
 

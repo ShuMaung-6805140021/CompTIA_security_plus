@@ -1,4 +1,4 @@
-# **SNMP – Cybersecurity (Network Monitoring)**
+# **SNMP – (Network Monitoring)**
 
 **SNMP (Simple Network Management Protocol)** is a network protocol used to monitor and manage network devices such as routers, switches, servers, printers, and firewalls.
 
