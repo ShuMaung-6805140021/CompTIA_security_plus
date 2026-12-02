@@ -118,7 +118,7 @@ Instead of automatically blocking every suspicious transaction:
 | SHAP and LIME            | Explainability                 | Understand why the AI model produced a particular result. |
 | Human-in-the-Loop Review | Human oversight                | Allow humans to review and validate AI decisions.         |
 
-## CompTIA Security+ Exam Tips
+##
 
 Remember these three distinctions:
 
