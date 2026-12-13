@@ -32,3 +32,5 @@
 ## Workflow Building Best Practices
 
 - Every step needs clear trigger and clear action
+- Desing workflows for visibility(log every action that the automation is going to take so that you can audit it later on)
+- Test workflows in safe environment befor deployment
