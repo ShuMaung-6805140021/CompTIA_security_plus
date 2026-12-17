@@ -1,0 +1,2 @@
+- What is desired state management?
+- Desired state management is the practice of declaring how a system should be configured and then continuously enforcing that configuration by automatically remediating any drift that occurs over time.
